@@ -1,6 +1,6 @@
 {
-  "gasUrl": "",
+  "gasUrl": "https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbw2M85MficoPltfTVBX3fLYR1JlvoEuWfrSb9SRnnuojBMXs5lc5ZT-Yw9_z27A6EY1sA/exec/exec",
   "allowRawQueryCollection": false,
-  "privacyContact": "",
+  "privacyContact": "문의처 (예: 정보부 OOO 선생님)",
   "retentionDays": 365
 }
