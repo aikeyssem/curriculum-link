@@ -1,0 +1,803 @@
+{
+ "summary": {
+  "builtAt": "2026-11-29T12:31:11",
+  "dataVersion": "2026.11.29-1",
+  "counts": {
+   "standardsByGosi": {
+    "2022-33": 611,
+    "2024-3": 115,
+    "2026-1": 57
+   },
+   "domains": 173,
+   "contentSystems": 74
+  },
+  "standardStatus": {
+   "unverified": 0,
+   "verified": 783
+  },
+  "issues": {
+   "error": 0,
+   "warn": 57,
+   "info": 40
+  },
+  "contentElementVerifiedRatio": 0.921
+ },
+ "issues": [
+  {
+   "level": "info",
+   "subject": "soc",
+   "gosi": null,
+   "code": null,
+   "kind": "manual-correction",
+   "message": "수동 기호 복원 '？？삼국사기？？'→'『삼국사기』' (NCIC 웹 원문 HTML에서 『』 기호가 '？'로 깨짐. 공식 PDF는 같은 자리의 기호를 사용자 정의 문…)"
+  },
+  {
+   "level": "info",
+   "subject": "soc",
+   "gosi": null,
+   "code": null,
+   "kind": "manual-correction",
+   "message": "수동 기호 복원 '？？삼국유사？？'→'『삼국유사』' (위와 같음(같은 문단의 『삼국유사』).…)"
+  },
+  {
+   "level": "info",
+   "subject": "sci",
+   "gosi": null,
+   "code": null,
+   "kind": "manual-correction",
+   "message": "수동 기호 복원 '적용？설명하기'→'적용‧설명하기' (과학과 내용 체계표(물질 영역 과정·기능)에서 HTML 기호가 '？'로 깨짐. 공식 PDF 원문은 '적용‧설…)"
+  },
+  {
+   "level": "info",
+   "subject": "sci",
+   "gosi": null,
+   "code": null,
+   "kind": "manual-correction",
+   "message": "수동 기호 복원 '적용？설명하기'→'적용‧설명하기' (과학과 내용 체계표(물질 영역 과정·기능)에서 HTML 기호가 '？'로 깨짐. 공식 PDF 원문은 '적용‧설…)"
+  },
+  {
+   "level": "info",
+   "subject": "kor",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 웹 원문과 현행 정정본 PDF 차이 → PDF 문구로 정정 ('있'→'읽')"
+  },
+  {
+   "level": "warn",
+   "subject": "kor",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '듣기⋅말하기' 항목 자동 대조 일치율 0.836 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "kor",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '읽기' 항목 자동 대조 일치율 0.767 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "kor",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '문법' 항목 자동 대조 일치율 0.833 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "soc",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단 원문 대조 실패: 세계 여러 지역의 인구 분포와 특징을 도출하는 데 다양한 지도 및 통계 …"
+  },
+  {
+   "level": "warn",
+   "subject": "soc",
+   "gosi": "2024-3",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단 원문 대조 실패: 세계 여러 지역의 인구 분포와 특징을 도출하는 데 다양한 지도 및 통계 …"
+  },
+  {
+   "level": "warn",
+   "subject": "math",
+   "gosi": "2022-33",
+   "code": "[6수04-05]",
+   "kind": "explanation",
+   "message": "성취기준 해설 문단 원문 대조 실패: [6수04-05] 가능성이 직관적으로 파악되는 생활 속의 간단한 사건에 …"
+  },
+  {
+   "level": "warn",
+   "subject": "sci",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '물질' 항목 자동 대조 일치율 0.87 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "sci",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '과학과 사회' 항목 자동 대조 일치율 0.864 — 수동 확인 권장"
+  },
+  {
+   "level": "info",
+   "subject": "prac",
+   "gosi": "2022-33",
+   "code": "[6실04-06]",
+   "kind": "standard-text",
+   "message": "HTML과 PDF 문구 차이 → PDF와 일치하는 HWP 추출 문구 채택"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "warn",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단 원문 대조 실패: 건강 운동 및 생활 습관…"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "info",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "consideration",
+   "message": "적용 시 고려 사항 문단: 깨진 기호(？) 복원"
+  },
+  {
+   "level": "warn",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '운동' 항목 자동 대조 일치율 0.857 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '스포츠' 항목 자동 대조 일치율 0.633 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "pe",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '표현' 항목 자동 대조 일치율 0.824 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "music",
+   "gosi": "2024-3",
+   "code": "[4음02-05]",
+   "kind": "explanation",
+   "message": "성취기준 해설 문단 원문 대조 실패: [4음02-05] 이 성취기준은 지역에 전승되어 오는 음악 문화유산에 관…"
+  },
+  {
+   "level": "info",
+   "subject": "music",
+   "gosi": "2024-3",
+   "code": "[4음02-05]",
+   "kind": "standard-text",
+   "message": "웹 원문 문구 정정: [{'type': 'correction', 'from': '문화', 'to': '국가'}]"
+  },
+  {
+   "level": "warn",
+   "subject": "music",
+   "gosi": "2024-3",
+   "code": "[6음02-05]",
+   "kind": "explanation",
+   "message": "성취기준 해설 문단 원문 대조 실패: [6음02-05] 이 성취기준은 우리나라 음악 문화유산의 경험을 바탕으로…"
+  },
+  {
+   "level": "info",
+   "subject": "music",
+   "gosi": "2024-3",
+   "code": "[6음02-05]",
+   "kind": "standard-text",
+   "message": "웹 원문 문구 정정: [{'type': 'correction', 'from': '문화', 'to': '국가'}]"
+  },
+  {
+   "level": "warn",
+   "subject": "art",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '미적 체험' 항목 자동 대조 일치율 0.895 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "art",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '표현' 항목 자동 대조 일치율 0.857 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "art",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '감상' 항목 자동 대조 일치율 0.895 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "eng",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '이해(reception)' 항목 자동 대조 일치율 0.86 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "eng",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '표현(production)' 항목 자동 대조 일치율 0.714 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "eng",
+   "gosi": "2024-3",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '이해(reception)' 항목 자동 대조 일치율 0.86 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "eng",
+   "gosi": "2024-3",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '표현(production)' 항목 자동 대조 일치율 0.714 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 내가 누구인지 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 서로 관계를 맺으며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 누구로살아갈까' 항목 자동 대조 일치율 0.818 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 공동체 속에서 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 삶의 공간을 넓히며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 어디서 살아갈까' 항목 자동 대조 일치율 0.778 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 유형의 주기로 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 과거, 현재, 미래를 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 지금 어떻게 살아갈까' 항목 자동 대조 일치율 0.818 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 경험 하고 상상하고 만들며 생활 한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 느끼고 생각하고 표현하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "right",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 무엇을 하며 살아갈까' 항목 자동 대조 일치율 0.833 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 내가 누구인지 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 서로 관계를 맺으며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 누구로살아갈까' 항목 자동 대조 일치율 0.8 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 공동체 속에서 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 삶의 공간을 넓히며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 어디서 살아갈까' 항목 자동 대조 일치율 0.846 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 유형의 주기로 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 과거, 현재, 미래를 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 지금 어떻게 살아갈까' 항목 자동 대조 일치율 0.778 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 경험 하고 상상하고 만들며 생활 한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 느끼고 생각하고 표현하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "wise",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 무엇을 하며 살아갈까' 항목 자동 대조 일치율 0.846 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 내가 누구인지 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 서로 관계를 맺으며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 누구로살아갈까' 항목 자동 대조 일치율 0.818 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 공동체 속에서 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 삶의 공간을 넓히며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 어디서 살아갈까' 항목 자동 대조 일치율 0.75 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 여러 유형의 주기로 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 과거, 현재, 미래를 생각하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 지금 어떻게 살아갈까' 항목 자동 대조 일치율 0.818 — 수동 확인 권장"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 경험 하고 상상하고 만들며 생활 한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "key-idea",
+   "message": "핵심 아이디어 원문 대조 실패: 우리는 느끼고 생각하고 표현하며 생활한다.…"
+  },
+  {
+   "level": "warn",
+   "subject": "joy",
+   "gosi": "2022-33",
+   "code": null,
+   "kind": "content-system",
+   "message": "내용 체계 '우리는 무엇을 하며 살아갈까' 항목 자동 대조 일치율 0.8 — 수동 확인 권장"
+  }
+ ]
+}

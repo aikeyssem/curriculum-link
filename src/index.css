@@ -1,0 +1,11 @@
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { -webkit-text-size-adjust: 100%; }
+body { @apply bg-white text-slate-800 antialiased; font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; }
+.doc-preview table { border-collapse: collapse; width: 100%; }
+.doc-preview th, .doc-preview td { border: 1px solid #94a3b8; padding: 4px 6px; vertical-align: top; font-size: 12.5px; }
+.doc-preview th { background: #eef2f7; }
+@media print { .no-print { display: none !important; } }
