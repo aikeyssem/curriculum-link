@@ -1,0 +1,44 @@
+{
+  "name": "curriculum-link",
+  "private": true,
+  "version": "0.1.0",
+  "description": "교육과정 LINK — 2022 개정 교육과정 검색·교과 융합 추천·프로젝트 수업 설계 웹앱",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run-scenarios.mjs",
+    "data:build": "python3 scripts/build_curriculum.py",
+    "data:validate": "node scripts/validate-data.mjs",
+    "typecheck": "tsc -b --noEmit",
+    "test:gas": "node tests/gas/gas-sim.mjs"
+  },
+  "dependencies": {
+    "@kfonts/nanum-gothic": "0.2.0",
+    "docx": "9.5.1",
+    "file-saver": "2.0.5",
+    "idb": "8.0.3",
+    "pdfmake": "0.2.20",
+    "pretendard": "1.3.9",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.0"
+  },
+  "devDependencies": {
+    "@types/file-saver": "2.0.7",
+    "@types/pdfmake": "0.2.11",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "fake-indexeddb": "6.0.0",
+    "jsdom": "25.0.1",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.6.3",
+    "vite": "6.0.7",
+    "vitest": "2.1.8"
+  }
+}

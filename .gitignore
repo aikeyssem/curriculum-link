@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build-cache/
+scripts/__pycache__/
+# 원문 자료(교육과정 PDF·HWP, 교사 실명·학교명이 들어 있는 과정안 등)는 저장소에 올리지 않습니다.
+source/
+test-results/
+*.log
+.DS_Store
+*.tsbuildinfo
