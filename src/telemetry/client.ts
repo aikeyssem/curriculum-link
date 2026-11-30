@@ -18,6 +18,7 @@ export type EventType =
   | 'combo_select'
   | 'project_create'
   | 'project_save'
+  | 'inquiry_suggest'
   | 'document_download'
   | 'feedback';
 

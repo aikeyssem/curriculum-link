@@ -8,6 +8,7 @@ import { Badge, Button, Card, Chip, Empty, Field, fmtTime, Input, Notice, Offici
 import { newAssessment, newLesson, type AssessCategory, type Project } from '../types/project';
 import { BAND_LABEL, gradeToBand } from '../types/curriculum';
 import { track } from '../telemetry/client';
+import InquiryHelper, { type HelperFocus } from '../components/InquiryHelper';
 
 type Tab = 'info' | 'analysis' | 'redesign' | 'lessons' | 'assessment';
 
@@ -84,6 +85,7 @@ type Upd = (fn: (p: Project) => void) => void;
 
 function InfoTab({ p, update }: { p: Project; update: Upd }) {
   const { cur } = useApp();
+  const [helper, setHelper] = useState<HelperFocus | null>(null);
   if (!cur) return null;
   const subs = cur.subjectsIn(p.profile);
   const band = gradeToBand(p.info.grade);
@@ -146,10 +148,21 @@ function InfoTab({ p, update }: { p: Project; update: Upd }) {
         <Field label="프로젝트 설명" className="md:col-span-2">
           <TextArea value={p.info.description} onChange={(e) => update((x) => void (x.info.description = e.target.value))} />
         </Field>
-        <Field label="핵심 질문" className="md:col-span-2">
+        <Field
+          label={
+            <span className="flex items-center gap-2">
+              핵심 질문
+              <Button size="sm" variant="green" onClick={(e) => (e.preventDefault(), setHelper('essential'))} data-testid="eq-suggest">
+                핵심 질문 추천
+              </Button>
+            </span>
+          }
+          className="md:col-span-2"
+        >
           <TextArea value={p.info.essentialQuestion} onChange={(e) => update((x) => void (x.info.essentialQuestion = e.target.value))} placeholder="프로젝트 전체를 이끄는 질문" data-testid="info-eq" />
         </Field>
       </div>
+      {helper && <InquiryHelper p={p} update={update} open onClose={() => setHelper(null)} focus={helper} />}
       {p.origin?.type && p.origin.type !== 'manual' && (
         <p className="mt-3 text-xs text-slate-500">
           출발: {p.origin.type === 'forward' ? `키워드 추천 '${p.origin.keyword}' · ${p.origin.comboName}` : `역방향 추천 (중심 ${p.origin.centerCode})`}
@@ -253,6 +266,7 @@ function AnalysisTab({ p, update }: { p: Project; update: Upd }) {
 
 function RedesignTab({ p, update }: { p: Project; update: Upd }) {
   const { cur } = useApp();
+  const [helper, setHelper] = useState(false);
   if (!cur) return null;
   const kiIds = [...new Set(p.standards.map((s) => cur.byId(s.id)?.contentSystemId).filter(Boolean))] as string[];
   const officialKi = kiIds.map((id) => cur.contentSystem(id)!).filter(Boolean);
@@ -280,9 +294,18 @@ function RedesignTab({ p, update }: { p: Project; update: Upd }) {
         )}
       </Card>
       <Card>
-        <div className="mb-2 flex items-center gap-2">
+        <div className="mb-2 flex flex-wrap items-center gap-2">
           <TeacherLabel /> <span className="text-sm text-slate-500">교사가 재구성한 내용 — 공식 원문과 구분되어 문서에 표시됩니다.</span>
         </div>
+        <div className="mb-3 rounded-lg border border-leaf-200 bg-leaf-50 p-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="flex-1 text-sm text-leaf-700">핵심 아이디어나 탐구 질문을 정하기 어렵다면, 성취기준을 바탕으로 초안과 도움자료 사례를 추천받아 보세요.</div>
+            <Button variant="green" onClick={() => setHelper(true)} data-testid="open-inquiry-helper">
+              탐구 질문 도우미
+            </Button>
+          </div>
+        </div>
+        {helper && <InquiryHelper p={p} update={update} open onClose={() => setHelper(false)} />}
         <div className="space-y-3">
           {F('keyIdeas', '재구성한 핵심 아이디어', '여러 교과의 핵심 아이디어를 프로젝트 맥락으로 재진술', 'rd-keyidea')}
           {F('unitQuestion', '단원(프로젝트) 탐구 질문', '예: 기후 위기를 줄이기 위해 우리 학교는 무엇을 할 수 있을까?', 'rd-unitq')}
@@ -304,6 +327,7 @@ function RedesignTab({ p, update }: { p: Project; update: Upd }) {
 
 function LessonsTab({ p, update }: { p: Project; update: Upd }) {
   const { cur } = useApp();
+  const [helper, setHelper] = useState(false);
   if (!cur) return null;
   const planned = p.lessons.reduce((a, l) => a + (Number(l.hours) || 0), 0);
   let cum = 0;
@@ -323,10 +347,14 @@ function LessonsTab({ p, update }: { p: Project; update: Upd }) {
         <Notice kind={planned === p.info.totalHours ? 'ok' : 'warn'} className="flex-1">
           총 차시 {p.info.totalHours} / 실제 편성 {planned}차시 {planned === p.info.totalHours ? '— 일치합니다.' : `— ${planned > p.info.totalHours ? planned - p.info.totalHours + '차시 초과' : p.info.totalHours - planned + '차시 부족'}`}
         </Notice>
+        <Button variant="green" onClick={() => setHelper(true)} data-testid="lesson-suggest">
+          차시 탐구 질문 추천
+        </Button>
         <Button variant="primary" onClick={() => update((x) => void x.lessons.push(newLesson(x.info.centerSubject)))} data-testid="add-lesson">
           차시 추가
         </Button>
       </div>
+      {helper && <InquiryHelper p={p} update={update} open onClose={() => setHelper(false)} focus="lesson" />}
       {p.lessons.length === 0 ? (
         <Empty>[차시 추가]를 눌러 차시 지도 계획을 작성하세요.</Empty>
       ) : (

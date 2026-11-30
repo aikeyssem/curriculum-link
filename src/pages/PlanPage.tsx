@@ -5,6 +5,8 @@ import { AssessmentEditor, GraspsEditor, SaveStatus } from './DesignPage';
 import { Badge, Button, Card, Empty, Field, Input, Notice, OfficialText, Select, TeacherLabel, TextArea } from '../components/ui';
 import { DETAILED_SECTIONS, newActivity, newSurveyItem, uid, type DetailedSectionKey, type Project } from '../types/project';
 import { BAND_LABEL } from '../types/curriculum';
+import { useState } from 'react';
+import InquiryHelper from '../components/InquiryHelper';
 
 type Upd = (fn: (p: Project) => void) => void;
 
@@ -298,6 +300,7 @@ const STAGE_PRESETS: Record<string, string[]> = {
 
 function LessonBlock({ p, update }: { p: Project; update: Upd }) {
   const { cur } = useApp();
+  const [helper, setHelper] = useState(false);
   const plan = p.plan;
   const H = (k: keyof Project['plan']['header'], label: string, ph?: string) => (
     <Field label={label}>
@@ -354,6 +357,13 @@ function LessonBlock({ p, update }: { p: Project; update: Upd }) {
           })}
         </div>
       </div>
+      <div className="flex flex-wrap items-center gap-2 rounded-lg border border-leaf-200 bg-leaf-50 p-3">
+        <div className="flex-1 text-sm text-leaf-700">본시 핵심 아이디어·탐구 질문·안내 질문을 성취기준에서 추천받을 수 있습니다.</div>
+        <Button variant="green" onClick={() => setHelper(true)} data-testid="plan-suggest">
+          탐구 질문 도우미
+        </Button>
+      </div>
+      {helper && <InquiryHelper p={p} update={update} open onClose={() => setHelper(false)} focus="plan" />}
       <div className="grid gap-3 md:grid-cols-2">
         <Field label={<span className="flex items-center gap-2">핵심 아이디어(교사 재진술) <TeacherLabel /></span>} hint="공식 핵심 아이디어를 본시 맥락에 맞게 진술">
           <TextArea value={plan.keyIdea} onChange={(e) => update((x) => void (x.plan.keyIdea = e.target.value))} />

@@ -187,6 +187,44 @@ await step('차시 3행 추가·편집·순서 변경, 총 차시 일치 확인'
   assert(t.includes('일치합니다'), '총 차시 일치 표시 없음');
   await page.getByTestId('lesson-table').locator('button', { hasText: comboCodes[0] }).first().click();
 });
+await step('탐구 질문 도우미: 추천 문장을 단원 탐구 질문·핵심 질문·차시 표에 넣기', async () => {
+  await page.getByRole('tab', { name: /재구성·탐구 질문/ }).click();
+  const before = await page.getByTestId('rd-unitq').inputValue();
+  await page.getByTestId('open-inquiry-helper').click();
+  await page.getByTestId('inquiry-helper').waitFor();
+  const n = await page.getByTestId('inquiry-suggestion').count();
+  assert(n >= 8, `추천 문장 ${n}개`);
+  const uq = page.getByTestId('unit-questions').getByTestId('inquiry-suggestion').first();
+  const qText = (await uq.locator('div.text-\\[15px\\]').innerText()).trim();
+  await uq.getByTestId('inquiry-insert').click();
+  const helperText = await page.getByTestId('inquiry-helper').innerText();
+  assert(helperText.includes('서울특별시교육청') && helperText.includes('규칙 기반 초안'), '출처·초안 안내 없음');
+  await shot('s4-inquiry-helper');
+  await page.keyboard.press('Escape');
+  const after = await page.getByTestId('rd-unitq').inputValue();
+  assert(after.includes(qText) && after.includes(before.trim()), `단원 탐구 질문에 반영 안 됨: ${after}`);
+  // 핵심 질문 추천
+  await page.getByRole('tab', { name: /기본 정보/ }).click();
+  await page.getByTestId('eq-suggest').click();
+  await page.getByTestId('inquiry-helper').waitFor();
+  await page.getByLabel('핵심 질문 주제').fill('기후 위기');
+  const eqRow = page.getByTestId('inquiry-suggestion').filter({ hasText: '기후 위기를 줄이기 위해' }).first();
+  await eqRow.getByTestId('inquiry-insert').click();
+  await page.keyboard.press('Escape');
+  const eq = await page.getByTestId('info-eq').inputValue();
+  assert(eq.includes('우리 반은 기후 위기를 줄이기 위해 어떤 일을 할 수 있을까요?'), '핵심 질문 반영 안 됨: ' + eq);
+  // 차시 탐구 질문 추천 → 차시 1행
+  await page.getByRole('tab', { name: /차시 계획/ }).click();
+  await page.getByTestId('lesson-suggest').click();
+  await page.getByTestId('inquiry-helper').waitFor();
+  const row = page.getByTestId('inquiry-suggestion').filter({ hasNotText: '사례' }).nth(3);
+  await row.getByLabel('넣을 곳').selectOption({ index: 7 });
+  const lq = (await row.locator('div.text-\\[15px\\]').innerText()).trim();
+  await row.getByTestId('inquiry-insert').click();
+  await page.keyboard.press('Escape');
+  const l1 = await page.getByLabel('1행 탐구 질문').inputValue();
+  assert(l1.includes(lq), `차시 1행 반영 안 됨: ${l1} / ${lq}`);
+});
 await step('평가 항목 추가·루브릭 작성, GRASPS 사용', async () => {
   await page.getByRole('tab', { name: /평가 계획/ }).click();
   await page.getByTestId('add-assess').click();

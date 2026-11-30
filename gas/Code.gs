@@ -34,6 +34,7 @@ var EVENT_TYPES = {
   combo_select: '교과 융합 추천 기록',
   project_create: '프로젝트 생성 기록',
   project_save: '프로젝트 생성 기록',
+  inquiry_suggest: '프로젝트 생성 기록',
   document_download: '문서 다운로드 기록',
   feedback: '오류 및 개선 의견'
 };
